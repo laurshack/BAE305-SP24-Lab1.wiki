@@ -1,4 +1,4 @@
-# Lab 1 Report - Knowing Your Instruments **Incomplete
+# Lab 1 Report - Knowing Your Instruments
 
 Group members:
 * Lauren Shackleford
@@ -8,31 +8,32 @@ Group members:
 Date: 1/18/2024
 
 ## Summary
-The purpose of this lab is to learn how to use various important pieces of electronic test equipment, which will be used in future labs. These instruments include a digital multimeter, oscilloscope, function generator, and DC power supply. This lab is also an introduction to the online platform GitHub.
+The purpose of this lab is to learn how to use various important pieces of electronic test equipment, which will be used in future labs. These instruments include a digital multimeter, oscilloscope, function generator, and DC power supply. This lab is also an introduction to the online platform GitHub, which will be an important resource used throughout this class and will be used to submit lab reports.
 
+Within this lab, values were measured and compared to the expected values of resistance, capacitance, and voltage, and different methods of observing function generator output were compared. The results of the lab showed whether our components fell within the tolerance range, and we were reminded of the use of each piece of equipment as well as the importance of verifying component values. 
 
 ## Laboratory Procedure
 
-### Part 1 - Comparison of ideal vs. actual resistance using DMM
+### Task 1 - Measure and verify the resistance of various resistors.
 1. Determine and record the ideal resistance of the resistors given
 2. Using the ideal resistance find the tolerance
 3. Measure and record the actual resistance
-4. Check to see if actual resistances fall within the found tolerence
+4. Check to see if actual resistances fall within the found tolerance
 5. Repeat for each resistor
 
-### Part 2 - Comparison of ideal vs. actual capacitance using DMM
+### Task 2 - Measure and verify the capacitance of various capacitors.
 1. Determine and record the ideal capacitance of the capacitors given
 2. Using the ideal capacitance find the tolerance
 3. Measure and record the actual capacitance
-4. Check to see if actual capacitances fall within the found tolerence
+4. Check to see if actual capacitances fall within the found tolerance
 5. Repeat for each capacitor
 
-### Part 3 - Comparison of power source ideal voltage vs. actual voltage
+### Task 3 - Measure and verify the voltage output of the DCPS.
 1. Set power source to required voltage(s)
-2. Measure, record and compare ideal output voltage and actual output voltage
+2. Measure, record and compare ideal output voltage and actual output voltage. Measure the main output values, and also measure the value of the 3.3/5.0V and 12V outputs.
 3. Repeat for each required voltage
 
-### Part 4 - Comparing measured amplitude and frequency through different methods
+### Task 4 - Measure and verify the function generator output.
 1. Set the function generator to its maximum amplitude and a frequency of 2kHz
 2. Connect the Oscope and adjust the parameters to observe the produced voltage
 3. Using the Oscope, first measure the sine wave by counting the squares on the screen and using the metric they are measuring
@@ -44,7 +45,7 @@ The purpose of this lab is to learn how to use various important pieces of elect
 
 ## Results
 
-### Part 1 - Resistors
+### Task 1 - Resistors
 | Resistor | Color code | Expected Resistance (Ω) | Min allowable value (Ω) | Max allowable  value (Ω) | Measured Resistance (Ω) |
 |:--------:|------------|:-----------------------:|-------------------------|:------------------------:|-------------------------|
 |   R1     | Red, black, orange, gold    | 20000 +/- 5%   | 19000   | 21000   | 19770   |          
@@ -53,7 +54,7 @@ The purpose of this lab is to learn how to use various important pieces of elect
 |   R4     | Orange, orange, green, gold | 3300000 +/- 5% | 3135000 | 3465000 | 3378000 |
 
 
-### Part 2 - Capacitors
+### Task 2 - Capacitors
 | Capacitor | Expected Capacitance (Ω) | Tolerance | Measured Capacitance (μF) | Polar? |
 |:---------:|--------------------------|:---------:|---------------------------|:------:|
 |    C1     | 100     | +/- 2%  | 97.4    | Yes  |          
@@ -69,7 +70,7 @@ Does the polarity affect the measurement of the eletrolutic capacitor?
 * The polarity or direction that the capacitors are oriented in when being measured does not affect the measured value of capacitance.
 
 
-### Part 3 - DC Power Supply
+### Task 3 - DC Power Supply
 **Main Output**
 | Provided Voltage (V) | Measured Voltage (V) |
 |:--------------------:|----------------------|
@@ -85,7 +86,7 @@ Does the polarity affect the measurement of the eletrolutic capacitor?
 |   12.0               |  11.94               |
 
 
-### Part 4 - Function Generator
+### Task 4 - Function Generator
 | Method of Measurement | Amplitude (V) | Frequency (Hz) |
 |:---------------------:|---------------|:--------------:|
 | Counting Squares             | 10   | 2000 |
@@ -106,9 +107,6 @@ Reducing the amplitude of the function generator causes the measured voltage to 
 
 
 ## Conclusion
-
-
-
-
+This lab helped to refamiliarize students with common measuring and testing equipment used for DC circuits. These pieces of equipment will be important for labs throughout the semester, so the processes from this lab will provide helpful background knowledge when completing future labs. This lab also served as a reminder that it is important to verify the values of components like resistors, so that you can ensure that the circuit will behave as expected.
 
 
