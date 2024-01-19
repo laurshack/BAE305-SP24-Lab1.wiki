@@ -10,7 +10,7 @@ Date: 1/18/2024
 ## Summary
 The purpose of this lab is to learn how to use various important pieces of electronic test equipment, which will be used in future labs. These instruments include a digital multimeter, oscilloscope, function generator, and DC power supply. This lab is also an introduction to the online platform GitHub, which will be an important resource used throughout this class and will be used to submit lab reports.
 
-Within this lab, values were measured and compared to the expected values of resistance, capacitance, and voltage, and different methods of observing function generator output were compared. The results of the lab showed whether our components fell within the tolerance range, and we were reminded of the use of each piece of equipment as well as the importance of verifying component values. 
+Within this lab, values were measured and compared to the expected values of resistance, capacitance, and voltage, and different methods of observing function generator output were compared. The results of the lab showed whether our components fell within the tolerance range.
 
 ## Laboratory Procedure
 
